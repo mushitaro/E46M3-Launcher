@@ -1,8 +1,12 @@
-# E46M3 /// Launcher
+# TSUNAGI///Manifold
 
 *[日本語版はこちら / Japanese version](README.ja.md)*
 
 A replacement home screen for the Android head unit fitted to a BMW E46 M3.
+
+TSUNAGI///Manifold was called E46M3 /// Launcher until 2026-10-20. The repository name and the
+package id (`app.tsunagi.e46m3.launcher`) keep the old name, because an OTA update installs over
+the app already on a unit only under the same id; the label on the unit is **Manifold**.
 
 It replaces the OEM launcher with a console modelled on the car's own switchgear:
 a display window, a key grid, and an "M" mode that turns the window into a
