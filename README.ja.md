@@ -1,8 +1,10 @@
-# E46M3 /// Launcher
+# TSUNAGI///Manifold
 
 *[English version](README.md)*
 
 BMW E46 M3 に載せた Android ヘッドユニット用の、ホーム画面置き換えアプリです。
+
+TSUNAGI///Manifold は、2026-10-20 まで E46M3 /// Launcher という名前でした。リポジトリ名とパッケージ ID（`app.tsunagi.e46m3.launcher`）は古い名前のままです。OTA の更新は、同じ ID のときだけ、ヘッドユニットに入っているアプリの上に入るためです。ヘッドユニットでの表示名は **Manifold** です。
 
 純正ランチャーを、車両のスイッチ類を模したコンソールに差し替えます。表示窓とキーの格子、そして表示窓がタコメーターに変わる「M」モード — 回転数は K+DCAN ケーブル経由で DME から直接読んでいます。
 
